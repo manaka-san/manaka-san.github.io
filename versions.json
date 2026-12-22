@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "grand-piano",
+      "name": "L-C-R Grand Piano",
+      "version": "1.0.4",
+      "url": "https://l-c-r.booth.pm/items/9413786",
+      "publishedAt": "2026-12-22",
+      "notes": [
+        "Meta Quest単体での物理モデリング演奏に対応",
+        "設定画面の下部にMIDI受信と音源の準備状況を表示",
+        "音源生成に失敗したときの自動再試行を追加し、弱音と余韻の処理を改善"
+      ]
+    },
+    {
+      "id": "piano-motion",
+      "name": "L-C-R Piano Motion",
+      "version": "1.0.3",
+      "url": "https://l-c-r.booth.pm/items/9413786",
+      "publishedAt": "2026-12-20",
+      "notes": [
+        "一部のアバターで頭の演奏モーションが反映されない不具合を修正"
+      ]
+    }
+  ]
+}
